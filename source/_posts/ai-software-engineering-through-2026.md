@@ -32,8 +32,8 @@ description: 如果概括一下 2026 年的 AI + 软件工程，我会用一句�
 
 <form onsubmit="return false" style="padding:20px;border:1px solid #ddd;border-radius:8px;background:white;font:14px sans-serif;color:#222">
   <div class="browser-h2" style="margin-top:0">登录</div>
-  <input placeholder="用户名" style="box-sizing:border-box;width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:4px">
-  <input type="password" placeholder="密码" style="box-sizing:border-box;width:100%;padding:10px;margin-bottom:12px;border:1px solid #ccc;border-radius:4px">
+  <input placeholder="用户名" style="box-sizing:border-box;width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:4px;color-scheme:light;background:white;color:#222">
+  <input type="password" placeholder="密码" style="box-sizing:border-box;width:100%;padding:10px;margin-bottom:12px;border:1px solid #ccc;border-radius:4px;color-scheme:light;background:white;color:#222">
   <button type="button" style="width:100%;padding:10px;background:#222;color:white;border:0;border-radius:4px">登录</button>
 </form>
 
@@ -72,8 +72,8 @@ font-weight: bold;
 <div style="background:linear-gradient(135deg,#eef2ff,#faf5ff);padding:20px;border:1px solid #e0e7ff;border-radius:24px;box-shadow:0 12px 32px #6366f133;font:14px sans-serif;text-align:center;color:#334155">
   <div style="margin:8px 0;color:#6366f1;font-size:24px;font-weight:800">欢迎回来！</div>
   <p style="color:#94a3b8;font-size:12px;margin-bottom:20px">登录账户，开启无限可能 ✨</p>
-  <input placeholder="👤 请输入用户名" style="all:revert;box-sizing:border-box;width:100%;padding:12px;border:1px solid #c7d2fe;border-radius:12px;background:white;margin-bottom:10px">
-  <input type="password" placeholder="🔒 请输入密码" style="all:revert;box-sizing:border-box;width:100%;padding:12px;border:1px solid #c7d2fe;border-radius:12px;background:white">
+  <input placeholder="👤 请输入用户名" style="all:revert;box-sizing:border-box;width:100%;padding:12px;border:1px solid #c7d2fe;border-radius:12px;color-scheme:light;background:white;color:#334155;margin-bottom:10px">
+  <input type="password" placeholder="🔒 请输入密码" style="all:revert;box-sizing:border-box;width:100%;padding:12px;border:1px solid #c7d2fe;border-radius:12px;color-scheme:light;background:white;color:#334155">
   <p style="text-align:right;color:#6366f1;font-size:12px">忘记密码？</p>
   <button style="all:revert;box-sizing:border-box;width:100%;padding:12px;border:0;border-radius:12px;background:linear-gradient(90deg,#6366f1,#a855f7);box-shadow:0 4px 14px #6366f155;color:white;font-weight:bold;text-align:center">立即登录 →</button>
   <p style="color:#94a3b8;font-size:12px">──── 或通过以下方式登录 ────</p>
