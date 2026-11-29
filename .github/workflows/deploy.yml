@@ -14,14 +14,14 @@ jobs:
       deployments: write
     steps:
       - name: '📥 检出 main 分支'
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           submodules: true
           fetch-depth: 0
           # 附带所有的 commit 记录，以更正文章修改时间
 
       - name: '🌲 安装 Node.js'
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 
@@ -30,7 +30,7 @@ jobs:
         with:
           cache: true
           run_install: true
-          version: latest
+          version: '10.33.0'
 
       - name: '⏰ 修正文章修改时间'
         run: pnpm fix-last-update
