@@ -54,10 +54,9 @@ jobs:
           WORKING_DIRECTORY: 'public'
 
       - name: '🌤️ 部署到 Cloudflare Pages'
-        uses: cloudflare/pages-action@1
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: 'chiyuki-blog'
-          directory: 'public'
+          command: pages deploy public --project-name=chiyuki-blog
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
