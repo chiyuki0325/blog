@@ -267,6 +267,15 @@ api_host:
 # inject:
   # script:
     # - '<script defer src="https://tj.zyglq.cn/script.js" data-website-id="6f5d8656-07b4-4111-ab3a-47c06c8f515e" data-no-instant="true"></script>'
+inject:
+  head:
+    - >-
+      <style>
+      .widget-wrapper.toc .widget-body .toc .toc-item.toc-level-3 > .toc-link {
+        padding-block: 0.375rem;
+      }
+      </style>
+
 ######## 自定义插件 ########
 # inject:
 # script:
