@@ -14,7 +14,7 @@ head:
 
 sidebar:
   logo:
-    avatar: "[https://imgsrc.chyk.ink/8mQ9M-dZdj9pJaTx.webp](/about)" # you can set avatar link in _config.yml or '[https://xxx.png](/about/)'
+    avatar: "[https://imgsrc.chyk.ink/wo5nsFOs81Tu1BXX.webp](/about)" # you can set avatar link in _config.yml or '[https://xxx.png](/about/)'
     title: "[config.title](/)" # you can set html tag like: '[<img no-lazy height="32px" src="xxx"/>](/)'
   menu:
     post: "[最新](/)"
@@ -267,15 +267,6 @@ api_host:
 # inject:
   # script:
     # - '<script defer src="https://tj.zyglq.cn/script.js" data-website-id="6f5d8656-07b4-4111-ab3a-47c06c8f515e" data-no-instant="true"></script>'
-inject:
-  head:
-    - >-
-      <style>
-      .widget-wrapper.toc .widget-body .toc .toc-item.toc-level-3 > .toc-link {
-        padding-block: 0.375rem;
-      }
-      </style>
-
 ######## 自定义插件 ########
 # inject:
 # script:

@@ -4,6 +4,11 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  buffer-equal-constant-time@1.0.1:
+    hash: 9e97520a0bd542b7aa17539a8e15f54daf54b6514b85a03f68ad64b53f26771f
+    path: patches/buffer-equal-constant-time@1.0.1.patch
+
 importers:
 
   .:
@@ -4441,7 +4446,7 @@ snapshots:
 
   buffer-crc32@0.2.13: {}
 
-  buffer-equal-constant-time@1.0.1: {}
+  buffer-equal-constant-time@1.0.1(patch_hash=9e97520a0bd542b7aa17539a8e15f54daf54b6514b85a03f68ad64b53f26771f): {}
 
   buffer-fill@1.0.0: {}
 
@@ -5977,7 +5982,7 @@ snapshots:
   jwa@1.0.2:
     dependencies:
       base64url: 0.0.6
-      buffer-equal-constant-time: 1.0.1
+      buffer-equal-constant-time: 1.0.1(patch_hash=9e97520a0bd542b7aa17539a8e15f54daf54b6514b85a03f68ad64b53f26771f)
       ecdsa-sig-formatter: 1.0.11
 
   jws@3.0.0:
